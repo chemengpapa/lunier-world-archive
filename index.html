@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>三姉妹とリユニエの星環 特設ページβ | Lunier World Archive rev5</title>
+  <meta name="description" content="長編ファンタジー『三姉妹とリユニエの星環』の本編入口・あらすじ・キャラクター・世界観・ワールドアーカイブをまとめた特設ページβ版。" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="luminia-particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <header id="top" class="site-header special-header">
+    <div class="header-bg"></div>
+    <nav class="top-nav">
+      <div class="brand">
+        <span class="brand-mark">✦</span>
+        <span>
+          <strong>リユニエ世界図書館</strong>
+          <small>SPECIAL PAGE β / ARCHIVE rev5</small>
+        </span>
+      </div>
+      <div class="nav-actions">
+        <a href="#story">Story</a>
+        <a href="#read">Read</a>
+        <a href="#characters-spotlight">Characters</a>
+        <a href="#districts">World</a>
+        <a href="#archive">Archive</a>
+        <a href="#author">Author</a>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="テーマ切替">☾</button>
+      </div>
+    </nav>
+
+    <section class="hero hero-special">
+      <div class="hero-orbit" aria-hidden="true">
+        <span class="orbit orbit-meaning"></span>
+        <span class="orbit orbit-logic"></span>
+        <span class="orbit orbit-life"></span>
+      </div>
+
+      <div class="hero-main-grid">
+        <div class="hero-copy-block">
+          <p class="eyebrow">ルナエール中央図書館・閉架書庫</p>
+          <h1 id="siteTitle">三姉妹とリユニエの星環<br><span>World Archive rev5</span></h1>
+          <p id="siteTagline" class="hero-copy">
+            裏切り者にされた三姉妹が、失われた精霊と記憶を取り戻す再起のファンタジー。
+          </p>
+          <div class="hero-actions special-actions">
+            <a class="primary-link" href="#read">本編を読む</a>
+            <a class="ghost-link" href="#story">あらすじを見る</a>
+            <a class="ghost-link" href="#districts">世界観を見る</a>
+            <a class="ghost-link" href="#author">作者SNSを見る</a>
+          </div>
+        </div>
+        <figure class="hero-visual-card">
+          <img id="mainVisual" src="./assets/illustrations/sisters-keyvisual.png" alt="三姉妹とリユニエの星環 メインビジュアル" />
+          <figcaption>三姉妹 キービジュアル</figcaption>
+        </figure>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="concept-panel reveal special-lead">
+      <div>
+        <p class="section-kicker">Entrance</p>
+        <h2>本編を読む前の入口としても、読んだ後に世界を歩き直す場所としても。</h2>
+      </div>
+      <p>
+        このページは、小説本文・青PDP・イラスト・世界設定カードをつなぐβ版特設ページです。
+        まずはあらすじから入り、気になった人物・都市・精霊をアーカイブで深掘りできます。
+      </p>
+    </section>
+
+    <section id="story" class="story-section reveal">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Story</p>
+          <h2>あらすじ</h2>
+        </div>
+        <div id="themeChips" class="theme-chips"></div>
+      </div>
+      <div class="story-card">
+        <p id="storySynopsis"></p>
+      </div>
+    </section>
+
+    <section id="read" class="read-section reveal">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Read</p>
+          <h2>本編を読む</h2>
+          <p>読む場所の役割を分けて整理しています。</p>
+        </div>
+      </div>
+      <div id="readLinksGrid" class="read-links-grid"></div>
+    </section>
+
+    <section id="characters-spotlight" class="characters-spotlight-section reveal">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Characters</p>
+          <h2>三姉妹</h2>
+          <p>物語の中心となる三人。カードを押すと、アーカイブの詳細が開きます。</p>
+        </div>
+        <a class="tiny-link" href="#archive">全カードを見る</a>
+      </div>
+      <div id="characterSpotlight" class="character-spotlight-grid"></div>
+    </section>
+
+    <section id="districts" class="district-section reveal">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">World</p>
+          <h2>リユニエ三地区と都市ホットスポット</h2>
+          <p>地区を選び、都市ノードを押すと、都市詳細パネルと関連カードが連動します。</p>
+        </div>
+        <div class="district-buttons" id="districtButtons"></div>
+      </div>
+
+      <div id="districtStage" class="district-stage tone-life">
+        <div class="district-visual" id="districtVisual">
+          <div class="district-rings" aria-hidden="true"></div>
+          <div class="district-map" id="districtMap"></div>
+          <div class="district-legend">
+            <span class="legend-dot"></span>
+            <span>都市ノードをクリック</span>
+          </div>
+        </div>
+
+        <div class="district-info">
+          <p class="section-kicker" id="districtSubtitle">生命ルミナ圏</p>
+          <h2 id="districtName">ルゼア地区</h2>
+          <p class="district-copy" id="districtCopy"></p>
+          <p id="districtDescription"></p>
+          <dl class="district-facts">
+            <div><dt>対応する三姉妹</dt><dd id="districtSister"></dd></div>
+            <div><dt>ルミナ系統</dt><dd id="districtLuminia"></dd></div>
+            <div><dt>大精霊</dt><dd id="districtSpirit"></dd></div>
+          </dl>
+          <div id="districtKeywords" class="tags"></div>
+
+          <article id="cityFocus" class="city-focus">
+            <p class="section-kicker">Selected City</p>
+            <h3 id="cityFocusName">都市を選択してください</h3>
+            <p id="cityFocusSummary">左の都市ノードをクリックすると、ここに都市の概要と関連要素が表示されます。</p>
+            <div id="cityFocusRelated" class="tags"></div>
+            <div class="city-focus-actions">
+              <button id="openCityCardBtn" class="primary-link button-like" type="button">都市カードを開く</button>
+              <button id="searchCityRelatedBtn" class="ghost-button" type="button">関連カードを見る</button>
+            </div>
+          </article>
+
+          <button id="filterDistrictBtn" class="primary-link button-like wide" type="button">この地区のカードを見る</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="world-map" class="world-map-section reveal">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Luminia Ring Map</p>
+          <h2>リユニエ世界環</h2>
+          <p>三姉妹・三ルミナ・三地区の関係を、動くミニマップとして表示します。</p>
+        </div>
+        <p class="hint">各ルミナ環をクリックすると、関連カードへ絞り込みます。</p>
+      </div>
+
+      <div class="ring-map">
+        <button class="ring-node life" data-map-filter="生命">
+          <span class="node-symbol">紅</span>
+          <strong>生命ルミナ</strong>
+          <small>オルディナ / ルゼア</small>
+        </button>
+        <button class="ring-node logic" data-map-filter="論理">
+          <span class="node-symbol">青</span>
+          <strong>論理ルミナ</strong>
+          <small>ロゴス / セフィロス</small>
+        </button>
+        <button class="ring-node meaning" data-map-filter="意味">
+          <span class="node-symbol">紫</span>
+          <strong>意味ルミナ</strong>
+          <small>アクシオン / ノアグリフ</small>
+        </button>
+        <div class="ring-core">
+          <span>星環</span>
+          <small>Connection</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="mode-panel reveal" aria-label="表示モード">
+      <div>
+        <p class="section-kicker">Viewing Mode</p>
+        <h2>表示モード</h2>
+        <p>読者向け／第一部読了向け／作者向けで情報量を切り替えられます。</p>
+      </div>
+      <div class="mode-buttons">
+        <button class="mode-btn active" data-mode="reader">読者モード</button>
+        <button class="mode-btn" data-mode="part1">第一部読了</button>
+        <button class="mode-btn" data-mode="author">作者モード</button>
+      </div>
+    </section>
+
+    <section id="archive" class="archive-section reveal">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Archive</p>
+          <h2>青PDP資料庫 / 世界設定カード</h2>
+          <p>初見向けの入口から一歩深く、人物・精霊・ルミナ・地区・都市・用語を検索できます。</p>
+        </div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="人物・精霊・都市・ルミナ・用語を検索..." />
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="カテゴリ切替">
+        <button class="tab active" data-category="all">すべて</button>
+        <button class="tab" data-category="character">人物</button>
+        <button class="tab" data-category="spirit">精霊</button>
+        <button class="tab" data-category="luminia">ルミナ</button>
+        <button class="tab" data-category="district">地区</button>
+        <button class="tab" data-category="city">都市</button>
+        <button class="tab" data-category="term">用語</button>
+      </div>
+
+      <div id="cardsGrid" class="cards-grid" aria-live="polite"></div>
+      <p id="emptyState" class="empty-state" hidden>該当するカードがありません。</p>
+    </section>
+
+    <section id="gallery" class="gallery-section reveal">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Illustration Gallery</p>
+          <h2>イラストギャラリー</h2>
+          <p>メインビジュアル、三姉妹、地区イメージ、扉絵などを少数精鋭で並べると特設ページ感が強まります。</p>
+        </div>
+        <a class="tiny-link" href="./assets/illustrations/_README.txt">画像追加メモ</a>
+      </div>
+
+      <div class="gallery-tabs">
+        <button class="gallery-tab active" data-gallery="all">すべて</button>
+        <button class="gallery-tab" data-gallery="三姉妹">三姉妹</button>
+        <button class="gallery-tab" data-gallery="九賢者">九賢者</button>
+        <button class="gallery-tab" data-gallery="精霊">精霊</button>
+        <button class="gallery-tab" data-gallery="都市">都市</button>
+        <button class="gallery-tab" data-gallery="地区">地区</button>
+      </div>
+
+      <div id="galleryGrid" class="gallery-grid"></div>
+    </section>
+
+    <section id="author" class="author-section reveal">
+      <div class="author-card">
+        <div>
+          <p class="section-kicker">Author</p>
+          <h2 id="authorName">ケミパパ</h2>
+          <p id="authorBio"></p>
+        </div>
+        <div id="authorLinks" class="author-links"></div>
+      </div>
+    </section>
+
+    <section class="guide-section reveal">
+      <p class="section-kicker">Next Revisions</p>
+      <h2>次の拡張案</h2>
+      <div class="roadmap">
+        <article>
+          <strong>rev5.1</strong>
+          <span>本番URLを設定。note、なろう、カクヨム、Xへの導線を有効化。</span>
+        </article>
+        <article>
+          <strong>rev5.2</strong>
+          <span>メインビジュアルと三姉妹イラストを差し替え。</span>
+        </article>
+        <article>
+          <strong>rev5.3</strong>
+          <span>各地区の背景イラストを差し替え、公開版の見た目を整える。</span>
+        </article>
+        <article>
+          <strong>rev6</strong>
+          <span>青PDP本文ビューア、または文学フリマ向けQR導線を追加。</span>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="detailDialog" class="detail-dialog">
+    <button id="closeDialog" class="close-btn" type="button" aria-label="閉じる">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>© 2026 ケミパパ / 三姉妹とリユニエの星環. All rights reserved.</p>
+    <p>本サイト内の文章・画像・キャラクター設定・世界観設定の無断転載、再配布、二次利用を禁じます。</p>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

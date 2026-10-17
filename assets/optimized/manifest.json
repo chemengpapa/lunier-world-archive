@@ -1,0 +1,782 @@
+[
+  {
+    "original": "amaryllis-main.jpg",
+    "width": 1000,
+    "height": 1496,
+    "original_bytes": 302738,
+    "variants": [
+      {
+        "file": "amaryllis-main-480.webp",
+        "width": 480,
+        "height": 718,
+        "bytes": 117846
+      },
+      {
+        "file": "amaryllis-main-960.webp",
+        "width": 960,
+        "height": 1436,
+        "bytes": 311236
+      },
+      {
+        "file": "amaryllis-main-1440.webp",
+        "width": 1000,
+        "height": 1496,
+        "bytes": 318580
+      }
+    ]
+  },
+  {
+    "original": "amezis-main.jpg",
+    "width": 768,
+    "height": 1024,
+    "original_bytes": 187720,
+    "variants": [
+      {
+        "file": "amezis-main-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 102442
+      },
+      {
+        "file": "amezis-main-960.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 220738
+      },
+      {
+        "file": "amezis-main-1440.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 220738
+      }
+    ]
+  },
+  {
+    "original": "axion-main.jpg",
+    "width": 768,
+    "height": 1024,
+    "original_bytes": 160351,
+    "variants": [
+      {
+        "file": "axion-main-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 88300
+      },
+      {
+        "file": "axion-main-960.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 167262
+      },
+      {
+        "file": "axion-main-1440.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 167262
+      }
+    ]
+  },
+  {
+    "original": "elena-main.jpg",
+    "width": 848,
+    "height": 1280,
+    "original_bytes": 175330,
+    "variants": [
+      {
+        "file": "elena-main-480.webp",
+        "width": 480,
+        "height": 725,
+        "bytes": 84062
+      },
+      {
+        "file": "elena-main-960.webp",
+        "width": 848,
+        "height": 1280,
+        "bytes": 175420
+      },
+      {
+        "file": "elena-main-1440.webp",
+        "width": 848,
+        "height": 1280,
+        "bytes": 175420
+      }
+    ]
+  },
+  {
+    "original": "elysia-main.jpg",
+    "width": 768,
+    "height": 1024,
+    "original_bytes": 138469,
+    "variants": [
+      {
+        "file": "elysia-main-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 73762
+      },
+      {
+        "file": "elysia-main-960.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 135676
+      },
+      {
+        "file": "elysia-main-1440.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 135676
+      }
+    ]
+  },
+  {
+    "original": "ignifa-main.png",
+    "width": 941,
+    "height": 1672,
+    "original_bytes": 2555548,
+    "variants": [
+      {
+        "file": "ignifa-main-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 111432
+      },
+      {
+        "file": "ignifa-main-960.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 271930
+      },
+      {
+        "file": "ignifa-main-1440.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 271930
+      }
+    ]
+  },
+  {
+    "original": "kagetsu-main.jpg",
+    "width": 768,
+    "height": 1024,
+    "original_bytes": 144912,
+    "variants": [
+      {
+        "file": "kagetsu-main-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 78928
+      },
+      {
+        "file": "kagetsu-main-960.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 146390
+      },
+      {
+        "file": "kagetsu-main-1440.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 146390
+      }
+    ]
+  },
+  {
+    "original": "karien-main.jpg",
+    "width": 768,
+    "height": 1024,
+    "original_bytes": 146059,
+    "variants": [
+      {
+        "file": "karien-main-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 81566
+      },
+      {
+        "file": "karien-main-960.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 155430
+      },
+      {
+        "file": "karien-main-1440.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 155430
+      }
+    ]
+  },
+  {
+    "original": "kelvas-main.png",
+    "width": 941,
+    "height": 1672,
+    "original_bytes": 2829845,
+    "variants": [
+      {
+        "file": "kelvas-main-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 132776
+      },
+      {
+        "file": "kelvas-main-960.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 326586
+      },
+      {
+        "file": "kelvas-main-1440.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 326586
+      }
+    ]
+  },
+  {
+    "original": "logos-main.jpg",
+    "width": 768,
+    "height": 1024,
+    "original_bytes": 141602,
+    "variants": [
+      {
+        "file": "logos-main-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 74740
+      },
+      {
+        "file": "logos-main-960.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 143978
+      },
+      {
+        "file": "logos-main-1440.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 143978
+      }
+    ]
+  },
+  {
+    "original": "luxhowl-main.png",
+    "width": 1122,
+    "height": 1402,
+    "original_bytes": 2717140,
+    "variants": [
+      {
+        "file": "luxhowl-main-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 94186
+      },
+      {
+        "file": "luxhowl-main-960.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 238394
+      },
+      {
+        "file": "luxhowl-main-1440.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 284360
+      }
+    ]
+  },
+  {
+    "original": "mikage-main.jpg",
+    "width": 768,
+    "height": 1280,
+    "original_bytes": 196024,
+    "variants": [
+      {
+        "file": "mikage-main-480.webp",
+        "width": 480,
+        "height": 800,
+        "bytes": 108970
+      },
+      {
+        "file": "mikage-main-960.webp",
+        "width": 768,
+        "height": 1280,
+        "bytes": 201942
+      },
+      {
+        "file": "mikage-main-1440.webp",
+        "width": 768,
+        "height": 1280,
+        "bytes": 201942
+      }
+    ]
+  },
+  {
+    "original": "mistros-main.png",
+    "width": 1122,
+    "height": 1402,
+    "original_bytes": 2777243,
+    "variants": [
+      {
+        "file": "mistros-main-480.webp",
+        "width": 480,
+        "height": 600,
+        "bytes": 98224
+      },
+      {
+        "file": "mistros-main-960.webp",
+        "width": 960,
+        "height": 1200,
+        "bytes": 266732
+      },
+      {
+        "file": "mistros-main-1440.webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 319918
+      }
+    ]
+  },
+  {
+    "original": "mona-main.jpg",
+    "width": 848,
+    "height": 1280,
+    "original_bytes": 188074,
+    "variants": [
+      {
+        "file": "mona-main-480.webp",
+        "width": 480,
+        "height": 725,
+        "bytes": 91096
+      },
+      {
+        "file": "mona-main-960.webp",
+        "width": 848,
+        "height": 1280,
+        "bytes": 190572
+      },
+      {
+        "file": "mona-main-1440.webp",
+        "width": 848,
+        "height": 1280,
+        "bytes": 190572
+      }
+    ]
+  },
+  {
+    "original": "noagriff-main.jpg",
+    "width": 1536,
+    "height": 1024,
+    "original_bytes": 305214,
+    "variants": [
+      {
+        "file": "noagriff-main-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 53138
+      },
+      {
+        "file": "noagriff-main-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 184660
+      },
+      {
+        "file": "noagriff-main-1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 329640
+      }
+    ]
+  },
+  {
+    "original": "ordina-main.jpg",
+    "width": 768,
+    "height": 1024,
+    "original_bytes": 142454,
+    "variants": [
+      {
+        "file": "ordina-main-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 75960
+      },
+      {
+        "file": "ordina-main-960.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 147284
+      },
+      {
+        "file": "ordina-main-1440.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 147284
+      }
+    ]
+  },
+  {
+    "original": "rafal-main.png",
+    "width": 941,
+    "height": 1672,
+    "original_bytes": 2787308,
+    "variants": [
+      {
+        "file": "rafal-main-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 131874
+      },
+      {
+        "file": "rafal-main-960.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 312672
+      },
+      {
+        "file": "rafal-main-1440.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 312672
+      }
+    ]
+  },
+  {
+    "original": "rao-main.jpg",
+    "width": 1000,
+    "height": 1496,
+    "original_bytes": 235614,
+    "variants": [
+      {
+        "file": "rao-main-480.webp",
+        "width": 480,
+        "height": 718,
+        "bytes": 89392
+      },
+      {
+        "file": "rao-main-960.webp",
+        "width": 960,
+        "height": 1436,
+        "bytes": 228350
+      },
+      {
+        "file": "rao-main-1440.webp",
+        "width": 1000,
+        "height": 1496,
+        "bytes": 237444
+      }
+    ]
+  },
+  {
+    "original": "reeva-main.jpg",
+    "width": 768,
+    "height": 1024,
+    "original_bytes": 154632,
+    "variants": [
+      {
+        "file": "reeva-main-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 88112
+      },
+      {
+        "file": "reeva-main-960.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 162268
+      },
+      {
+        "file": "reeva-main-1440.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 162268
+      }
+    ]
+  },
+  {
+    "original": "renaris-main.jpg",
+    "width": 768,
+    "height": 1024,
+    "original_bytes": 160155,
+    "variants": [
+      {
+        "file": "renaris-main-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 89208
+      },
+      {
+        "file": "renaris-main-960.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 163688
+      },
+      {
+        "file": "renaris-main-1440.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 163688
+      }
+    ]
+  },
+  {
+    "original": "ruzea-main.jpg",
+    "width": 1536,
+    "height": 1024,
+    "original_bytes": 293921,
+    "variants": [
+      {
+        "file": "ruzea-main-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 50804
+      },
+      {
+        "file": "ruzea-main-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 173978
+      },
+      {
+        "file": "ruzea-main-1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 319696
+      }
+    ]
+  },
+  {
+    "original": "sakuya-orochi-main.png",
+    "width": 941,
+    "height": 1672,
+    "original_bytes": 2745844,
+    "variants": [
+      {
+        "file": "sakuya-orochi-main-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 129184
+      },
+      {
+        "file": "sakuya-orochi-main-960.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 300100
+      },
+      {
+        "file": "sakuya-orochi-main-1440.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 300100
+      }
+    ]
+  },
+  {
+    "original": "sena-main.jpg",
+    "width": 768,
+    "height": 1024,
+    "original_bytes": 140264,
+    "variants": [
+      {
+        "file": "sena-main-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 75632
+      },
+      {
+        "file": "sena-main-960.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 140078
+      },
+      {
+        "file": "sena-main-1440.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 140078
+      }
+    ]
+  },
+  {
+    "original": "sephiros-main.jpg",
+    "width": 1536,
+    "height": 1024,
+    "original_bytes": 325589,
+    "variants": [
+      {
+        "file": "sephiros-main-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 55520
+      },
+      {
+        "file": "sephiros-main-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 189276
+      },
+      {
+        "file": "sephiros-main-1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 358152
+      }
+    ]
+  },
+  {
+    "original": "shien-main.png",
+    "width": 1024,
+    "height": 1536,
+    "original_bytes": 3015350,
+    "variants": [
+      {
+        "file": "shien-main-480.webp",
+        "width": 480,
+        "height": 720,
+        "bytes": 119190
+      },
+      {
+        "file": "shien-main-960.webp",
+        "width": 960,
+        "height": 1440,
+        "bytes": 316562
+      },
+      {
+        "file": "shien-main-1440.webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 345726
+      }
+    ]
+  },
+  {
+    "original": "sisters-keyvisual.png",
+    "width": 1536,
+    "height": 1024,
+    "original_bytes": 3290382,
+    "variants": [
+      {
+        "file": "sisters-keyvisual-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 65028
+      },
+      {
+        "file": "sisters-keyvisual-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 212910
+      },
+      {
+        "file": "sisters-keyvisual-1440.webp",
+        "width": 1440,
+        "height": 960,
+        "bytes": 388656
+      }
+    ]
+  },
+  {
+    "original": "sisters-subvisual.png",
+    "width": 1280,
+    "height": 670,
+    "original_bytes": 1938180,
+    "variants": [
+      {
+        "file": "sisters-subvisual-480.webp",
+        "width": 480,
+        "height": 251,
+        "bytes": 40026
+      },
+      {
+        "file": "sisters-subvisual-960.webp",
+        "width": 960,
+        "height": 502,
+        "bytes": 126356
+      },
+      {
+        "file": "sisters-subvisual-1440.webp",
+        "width": 1280,
+        "height": 670,
+        "bytes": 217052
+      }
+    ]
+  },
+  {
+    "original": "soleil-main.png",
+    "width": 941,
+    "height": 1672,
+    "original_bytes": 2699465,
+    "variants": [
+      {
+        "file": "soleil-main-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 121014
+      },
+      {
+        "file": "soleil-main-960.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 292926
+      },
+      {
+        "file": "soleil-main-1440.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 292926
+      }
+    ]
+  },
+  {
+    "original": "solius-main.jpg",
+    "width": 768,
+    "height": 1024,
+    "original_bytes": 126342,
+    "variants": [
+      {
+        "file": "solius-main-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 69462
+      },
+      {
+        "file": "solius-main-960.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 129764
+      },
+      {
+        "file": "solius-main-1440.webp",
+        "width": 768,
+        "height": 1024,
+        "bytes": 129764
+      }
+    ]
+  },
+  {
+    "original": "tsukihane-main.png",
+    "width": 941,
+    "height": 1672,
+    "original_bytes": 2923400,
+    "variants": [
+      {
+        "file": "tsukihane-main-480.webp",
+        "width": 480,
+        "height": 853,
+        "bytes": 149850
+      },
+      {
+        "file": "tsukihane-main-960.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 348926
+      },
+      {
+        "file": "tsukihane-main-1440.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 348926
+      }
+    ]
+  }
+]
